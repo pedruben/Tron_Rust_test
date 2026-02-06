@@ -1,0 +1,14 @@
+[project]
+name = "tron"
+version = "0.1.0"
+description = "A small Tron-inspired project, now in Python with pygame."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+  "pygame>=2.5",
+]
+
+[project.scripts]
+tron = "tron:main"
+
